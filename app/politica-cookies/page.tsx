@@ -28,7 +28,7 @@ const TABLE = (
                   <td>Necesar</td>
                 </tr>
                 <tr>
-                  <td>_ga, _ga_2HE5ZV7L84</td>
+                  <td>_ga, _ga_2HE5ZV7L84, _ga_2M9J9JCCKE</td>
                   <td>Google Analytics</td>
                   <td>Statistici despre pagini vizitate și interacțiuni (ex. apăsări pe WhatsApp sau telefon)</td>
                   <td>Până la 24 de luni</td>

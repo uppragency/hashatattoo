@@ -21,8 +21,10 @@ import { SITE_URL } from "@/lib/site";
 import { ogUrl } from "@/lib/og";
 
 const GA_ID = "G-2HE5ZV7L84";
+/** Al doilea flux GA4 (legat de Google Ads). Foloseste acelasi gtag.js si acelasi Consent Mode. */
+const GA_ID_ADS = "G-2M9J9JCCKE";
 /* Consent Mode v2: totul refuzat implicit; se actualizeaza din lib/consent.ts dupa alegerea utilizatorului. */
-const GTAG_INIT = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',wait_for_update:500});gtag('js',new Date());gtag('config','${GA_ID}');`;
+const GTAG_INIT = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'granted',wait_for_update:500});gtag('js',new Date());gtag('config','${GA_ID}');gtag('config','${GA_ID_ADS}');`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
