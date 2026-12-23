@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import Footer from "@/components/sections/footer";
+import { STUDIO_ID } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import ConsentMap from "@/components/ConsentMap";
 import QuoteForm from "@/components/QuoteForm";
@@ -54,6 +55,7 @@ export default function ContactPage() {
               inLanguage: "ro-RO",
               mainEntity: {
                 "@type": "TattooParlor",
+                "@id": STUDIO_ID,
                 name: "Hasha Tattoo",
                 url: `${SITE_URL}/`,
                 telephone: [TT.e164, PC.e164],

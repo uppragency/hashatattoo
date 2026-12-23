@@ -102,7 +102,7 @@ const content: GuideContent = {
             "Informații despre starea de sănătate a copilului: alergii, afecțiuni, tratamente.",
           ],
         },
-        "Acestea sunt exemple de practici întâlnite, nu cerințe prevăzute de ordin, iar studioul tău concret poate cere mai mult sau mai puțin. Pentru Hasha Tattoo, întreabă pe WhatsApp, la +40 766 422 219, ce documente sunt necesare, înainte de programare.",
+        "Acestea sunt exemple de practici întâlnite, nu cerințe prevăzute de ordin, iar studioul tău concret poate cere mai mult sau mai puțin. Pentru Hasha Tattoo, întreabă pe WhatsApp, la +40 752 259 040, ce documente sunt necesare, înainte de programare.",
         { h3: "Informarea și declarația" },
         "Norma cere ca orice client să fie informat despre riscurile procedurii și să completeze și să semneze o declarație pe propria răspundere, conform modelului din anexa ordinului. Studiourile păstrează aceste documente timp de doi ani. Pentru minori, cine semnează și în ce formă este un aspect pe care e bine să-l clarifici cu studioul înainte.",
         { h3: "Instrucțiunile de îngrijire" },
@@ -240,7 +240,7 @@ const content: GuideContent = {
         { h3: "Cum procedezi" },
         {
           ol: [
-            "Scrie pe WhatsApp la +40 766 422 219 și spune vârsta aproximativă, zona dorită și, dacă este vorba de un minor, că părintele sau tutorele este de acord.",
+            "Scrie pe WhatsApp la +40 752 259 040 și spune vârsta aproximativă, zona dorită și, dacă este vorba de un minor, că părintele sau tutorele este de acord.",
             "Întreabă ce documente sunt necesare și dacă părintele trebuie să fie prezent.",
             "Întreabă ce material și ce mărime de bijuterie se recomandă pentru anatomia ta.",
             "Programează-te într-un interval potrivit.",
@@ -398,7 +398,7 @@ const content: GuideContent = {
     },
     {
       q: "Cum întreb la Hasha Tattoo despre piercing la minori?",
-      a: "Scrie-ne pe WhatsApp la +40 766 422 219, cu vârsta, zona dorită și precizarea că părintele sau tutorele este de acord. Îți spunem ce documente sunt necesare și ce se poate face. Poți suna și luni până vineri, între 12:00 și 20:00.",
+      a: "Scrie-ne pe WhatsApp la +40 752 259 040, cu vârsta, zona dorită și precizarea că părintele sau tutorele este de acord. Îți spunem ce documente sunt necesare și ce se poate face. Poți suna și luni până vineri, între 12:00 și 20:00.",
     },
   ],
   cta: {
@@ -406,7 +406,7 @@ const content: GuideContent = {
     text: "Scrie-ne vârsta, zona dorită și dacă un părinte sau un tutore este de acord. Îți spunem sincer ce se poate face și ce documente sunt necesare.",
     wa: "Bună! Am o întrebare despre piercing la un minor la Hasha Tattoo: ce reguli se aplică și ce documente sunt necesare?",
   },
-  related: ["piercing-ureche-ghid", "cum-ingrijesti-un-piercing-nou", "cum-alegi-bijuteria-de-piercing"],
+  related: ["gauri-in-urechi-unde-se-fac", "piercing-ureche-ghid", "cum-ingrijesti-un-piercing-nou"],
 };
 
 export default content;

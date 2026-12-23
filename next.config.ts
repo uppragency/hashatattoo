@@ -11,6 +11,11 @@ const nextConfig: NextConfig = {
       { source: "/preturi.html", destination: "/preturi-tatuaje", permanent: true },
       { source: "/preturi", destination: "/preturi-tatuaje", permanent: true },
       { source: "/video", destination: "/portofoliu", permanent: true },
+      { source: "/comments/feed", destination: "/", permanent: true },
+      { source: "/feed", destination: "/ghiduri", permanent: true },
+      { source: "/tatuaje/feed", destination: "/tatuaje", permanent: true },
+      { source: "/piercing/feed", destination: "/piercing", permanent: true },
+      { source: "/blog", destination: "/ghiduri", permanent: true },
       { source: "/index.php", destination: "/", permanent: true },
       { source: "/index.php/:path+", destination: "/:path+", permanent: true },
     ];

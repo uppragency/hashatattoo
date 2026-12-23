@@ -5,7 +5,7 @@ import HomeMain from "@/components/sections/home-main";
 import Footer from "@/components/sections/footer";
 import Lightbox from "@/components/Lightbox";
 import JsonLd from "@/components/JsonLd";
-import { SITE_URL, SOCIAL_LINKS } from "@/lib/site";
+import { studioNode, websiteNode } from "@/lib/schema";
 
 const title = "Salon piercing și tatuaje București Sector 4 | Hasha Tattoo";
 const description =
@@ -32,28 +32,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "TattooParlor",
-          sameAs: SOCIAL_LINKS,
-          name: "Hasha Tattoo",
-          description: "Studio de tatuaje și piercing în București, Sector 4.",
-          telephone: "+40766422219",
-          email: "hashatattoo@gmail.com",
-          openingHoursSpecification: [
-            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "12:00", closes: "20:00" },
-          ],
-          url: `${SITE_URL}/`,
-          image: `${SITE_URL}/assets/studio.webp`,
-          hasMap: "https://www.google.com/maps?cid=8814312455281840630",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Bulevardul Mărășești nr. 80",
-            addressLocality: "București",
-            addressRegion: "Sector 4",
-            addressCountry: "RO",
-          },
-        }}
+        data={{ "@context": "https://schema.org", "@graph": [websiteNode(), studioNode()] }}
       />
       <JsonLd
         data={{

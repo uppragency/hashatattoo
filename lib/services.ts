@@ -211,9 +211,9 @@ export const services: Service[] = [
     slug: "piercing-ureche-bucuresti",
     kicker: "PIERCING URECHE",
     h1: ["Piercing ureche", "în București."],
-    title: "Piercing ureche București | Hasha Tattoo",
+    title: "Piercing ureche București: preț de la 80 lei | Hasha Tattoo",
     description:
-      "Piercing în ureche în București, Sector 4. Montare cu instrumente sterile, bijuterii alese potrivit anatomiei tale. Programează-te pe WhatsApp.",
+      "Piercing în ureche în București, Sector 4: lob 80 lei, helix, tragus, conch și industrial 150 lei. Ac steril, nu pistol. Programare pe WhatsApp.",
     lead: "Alegem împreună locul, bijuteria și poziția potrivite urechii tale. Montarea se face cu instrumente sterile, într-un studio privat din Sector 4.",
     heroImage: "pierce-6.webp",
     heroAlt: "Piercinguri și bijuterii pentru ureche, realizate la Hasha Tattoo",
@@ -244,9 +244,9 @@ export const services: Service[] = [
     slug: "piercing-buric-bucuresti",
     kicker: "PIERCING BURIC",
     h1: ["Piercing buric", "în București."],
-    title: "Piercing buric București | Hasha Tattoo",
+    title: "Piercing buric București: preț 150 lei | Hasha Tattoo",
     description:
-      "Piercing în buric în București, Sector 4. Montare cu instrumente sterile, bijuterie aleasă potrivit anatomiei tale, îngrijire explicată. Programare pe WhatsApp.",
+      "Piercing în buric în București, Sector 4: 150 lei. Montare sterilă, bijuterie potrivită anatomiei, vindecare 6 până la 12 luni, explicată pas cu pas.",
     lead: "Alegem împreună bijuteria și poziția potrivite. Montarea se face cu instrumente sterile, într-un spațiu privat și liniștit din Sector 4.",
     heroImage: "pierce-2.webp",
     heroAlt: "Piercing în buric cu bijuterie argintie, realizat la Hasha Tattoo",
@@ -277,7 +277,7 @@ export const services: Service[] = [
     slug: "piercing-cartilaj-bucuresti",
     kicker: "PIERCING HELIX ȘI TRAGUS",
     h1: ["Piercing helix și tragus", "în București."],
-    title: "Piercing helix și tragus București | Hasha Tattoo",
+    title: "Piercing helix și tragus București: 150 lei | Hasha Tattoo",
     description:
       "Piercing helix, tragus și alte piercinguri în cartilaj în București, Sector 4. Montare sterilă, bijuterie aleasă împreună, preț 150 lei. Scrie-ne pe WhatsApp.",
     lead: "Piercingurile în cartilaj cer poziționare atentă. Alegem împreună locul și bijuteria potrivite urechii tale, iar montarea se face cu instrumente sterile, într-un studio privat din Sector 4.",
@@ -305,9 +305,9 @@ export const services: Service[] = [
     slug: "piercing-industrial-bucuresti",
     kicker: "PIERCING INDUSTRIAL",
     h1: ["Piercing industrial", "în București."],
-    title: "Piercing industrial București | Hasha Tattoo",
+    title: "Piercing industrial București: preț 150 lei | Hasha Tattoo",
     description:
-      "Piercing industrial în București, Sector 4. Poziționare atentă pe anatomia urechii, montare sterilă, preț 150 lei. Programează-te pe WhatsApp.",
+      "Piercing industrial în București, Sector 4: 150 lei pentru ambele perforări. Verificăm anatomia urechii, montăm steril și explicăm vindecarea. Scrie-ne.",
     lead: "Piercingul industrial leagă două puncte din cartilajul urechii cu o singură bijuterie. Discutăm anatomia, poziția și bijuteria înainte de montare, într-un studio privat din Sector 4.",
     heroImage: "pierce-3.webp",
     heroAlt: "Piercing industrial în ureche, realizat la Hasha Tattoo",
@@ -333,9 +333,9 @@ export const services: Service[] = [
     slug: "piercing-dermal-bucuresti",
     kicker: "PIERCING DERMAL",
     h1: ["Piercing dermal", "în București."],
-    title: "Piercing dermal București | Hasha Tattoo",
+    title: "Piercing dermal București: preț 250 lei | Hasha Tattoo",
     description:
-      "Piercing dermal în București, Sector 4. Evaluare anatomică, montare sterilă, bijuteria inclusă în preț (250 lei). Programează-te pe WhatsApp.",
+      "Piercing dermal (microdermal) pe spate, torace și alte zone, în București, Sector 4. 250 lei cu bijuteria inclusă, vindecare 2 până la 3 luni. Scrie-ne.",
     lead: "Piercingul dermal se montează la suprafața pielii, pe zone precum spatele sau toracele. Începem cu o discuție despre zonă și anatomie, iar montarea se face cu instrumente sterile, în Sector 4.",
     heroImage: "pierce-5.webp",
     heroAlt: "Piercinguri dermale pe spate, realizate la Hasha Tattoo",
@@ -361,7 +361,7 @@ export const services: Service[] = [
     slug: "piercing-nas-bucuresti",
     kicker: "PIERCING NAS ȘI SEPTUM",
     h1: ["Piercing nas și septum", "în București."],
-    title: "Piercing nas și septum București | Hasha Tattoo",
+    title: "Piercing nas și septum București: 150 lei | Hasha Tattoo",
     description:
       "Piercing în nas și septum în București, Sector 4. Montare cu instrumente sterile, bijuterie aleasă împreună, preț 150 lei. Programare pe WhatsApp.",
     lead: "Alegem împreună locul și bijuteria potrivite feței tale. Montarea se face cu instrumente sterile, într-un studio privat din Sector 4, iar la final primești instrucțiuni clare de îngrijire.",
@@ -389,7 +389,7 @@ export const services: Service[] = [
     slug: "piercing-limba-bucuresti",
     kicker: "PIERCING ÎN LIMBĂ",
     h1: ["Piercing în limbă", "în București."],
-    title: "Piercing în limbă București | Hasha Tattoo",
+    title: "Piercing în limbă București: vindecare, îngrijire | Hasha",
     description:
       "Piercing în limbă în București, Sector 4. Poziționare atentă, montare cu instrumente sterile, îngrijire explicată pas cu pas. Programare pe WhatsApp.",
     lead: "Piercingul în limbă cere atenție la poziționare și la bijuterie. Discutăm anatomia și îngrijirea înainte de montare, într-un studio privat din Sector 4.",
@@ -411,6 +411,33 @@ export const services: Service[] = [
     ],
     cta: ["Hai să discutăm", "despre piercingul tău."],
     short: "PIERCING ÎN LIMBĂ",
+  },
+  {
+    slug: "piercing-spranceana-bucuresti",
+    kicker: "PIERCING ÎN SPRÂNCEANĂ",
+    h1: ["Piercing în sprânceană", "în București."],
+    title: "Piercing sprânceană București: 150 lei | Hasha Tattoo",
+    description:
+      "Piercing în sprânceană în București, Sector 4: 150 lei. Poziție aleasă pe forma feței tale, montare sterilă, vindecare 2 până la 4 luni. Scrie-ne pe WhatsApp.",
+    lead: "Alegem împreună unghiul și locul potrivite sprâncenei tale. Montarea se face cu instrumente sterile, într-un studio privat din Sector 4, iar la final primești instrucțiuni clare de îngrijire.",
+    heroImage: "pierce-11.webp",
+    heroAlt: "Piercing în sprânceană cu bijuterie cu țepi, realizat la Hasha Tattoo",
+    statementTitle: ["Un detaliu mic,", "la vedere."],
+    statement:
+      "Piercingul în sprânceană se observă din prima, așa că poziția contează mai mult decât bijuteria. Ne uităm la forma sprâncenei, la cât de ușor se prinde pielea și la rama ochelarilor, dacă porți. Marcăm punctele, le verifici în oglindă și montăm doar după ce ești de acord.",
+    gallery: [
+      { image: "pierce-11.webp", alt: "Piercing în sprânceană cu bijuterie cu țepi, realizat la Hasha Tattoo", label: "SPRÂNCEANĂ / PIERCING" },
+      { image: "pierce-10.webp", alt: "Bijuterii aurii pentru piercing, montate la Hasha Tattoo", label: "BIJUTERII / PIERCING" },
+    ],
+    principlesTitle: ["Cum lucrăm", "un piercing", "în sprânceană."],
+    principles: SAFE_PRINCIPLES("sprâncenei tale", "Alegem locul împreună"),
+    faq: [
+      PAIN_FAQ("sprânceană"),
+      { q: "Rămâne semn dacă îl scot?", a: "Poate rămâne o cicatrice mică în dreptul punctelor, de obicei acoperită parțial de sprânceană. Riscul crește dacă piercingul migrează și este lăsat prea mult timp." },
+      { q: "Cât costă?", a: "Piercingul în sprânceană costă 150 lei. Lista completă de prețuri este pe pagina Prețuri." },
+    ],
+    cta: ["Hai să discutăm", "despre piercingul tău."],
+    short: "PIERCING ÎN SPRÂNCEANĂ",
   },
 ];
 
