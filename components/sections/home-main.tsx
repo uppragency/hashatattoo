@@ -397,6 +397,27 @@ export default function HomeMain() {
           <div className="faq-list reveal">
             <details>
               <summary>
+                Cât costă un piercing la voi?
+                <span>+</span>
+              </summary>
+              <p>Lobul urechii costă 80 lei. Cartilajul, industrialul, nasul, septumul, buricul, buza și sprânceana costă 150 lei fiecare, iar dermalul 250 lei, cu bijuteria inclusă.</p>
+            </details>
+            <details>
+              <summary>
+                Unde este salonul de piercing și tatuaje?
+                <span>+</span>
+              </summary>
+              <p>Pe Bulevardul Mărășești nr. 80, în Sectorul 4 din București. Lucrăm luni până vineri, între 12:00 și 20:00, doar cu programare pe WhatsApp sau la telefon.</p>
+            </details>
+            <details>
+              <summary>
+                Folosiți ac sau pistol pentru piercing?
+                <span>+</span>
+              </summary>
+              <p>Lucrăm cu ac steril, de unică folosință, inclusiv pentru lobul urechii. Pistolul nu este potrivit pentru cartilaj.</p>
+            </details>
+            <details>
+              <summary>
                 Cum se face un tatuaj?
                 <span>+</span>
               </summary>
