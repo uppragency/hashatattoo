@@ -5,11 +5,11 @@ import { BUSINESS } from "@/lib/legal";
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-async function notify(service: string, placement: string, idea: string) {
+async function notify(service: string, placement: string, idea: string): Promise<boolean> {
   const key = process.env.RESEND_API_KEY;
-  if (!key) return;
+  if (!key) return false;
   try {
-    await fetch("https://api.resend.com/emails", {
+    const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -20,8 +20,11 @@ async function notify(service: string, placement: string, idea: string) {
       }),
       signal: AbortSignal.timeout(4000),
     });
-  } catch {
-    /* notificarea e secundara, cererea e deja salvata */
+    if (!res.ok) console.error("[requests] email failed", res.status);
+    return res.ok;
+  } catch (e) {
+    console.error("[requests] email failed", e);
+    return false;
   }
 }
 
@@ -55,13 +58,17 @@ export async function POST(req: Request) {
     console.warn("[requests] invalid payload", service);
     return NextResponse.json({ ok: false }, { status: 400 });
   }
-  try {
-    await rpc("submit_request", { p_service: service, p_placement: placement, p_idea: idea });
-    console.log("[requests] saved", service);
-    await notify(service, placement, idea);
-    return NextResponse.json({ ok: true });
-  } catch (e) {
-    console.error("[requests] save failed", service, e);
-    return NextResponse.json({ ok: false }, { status: 502 });
-  }
+  /* Baza de date si emailul sunt independente: daca una pica, cererea ajunge totusi la studio prin cealalta. */
+  const [saved, sent] = await Promise.all([
+    rpc("submit_request", { p_service: service, p_placement: placement, p_idea: idea }).then(
+      () => true,
+      (e) => {
+        console.error("[requests] save failed", service, e);
+        return false;
+      },
+    ),
+    notify(service, placement, idea),
+  ]);
+  console.log("[requests]", service, "saved:", saved, "email:", sent);
+  return saved || sent ? NextResponse.json({ ok: true }) : NextResponse.json({ ok: false }, { status: 502 });
 }

@@ -9,6 +9,7 @@ export async function rpc<T>(fn: string, args: Record<string, unknown>): Promise
     headers: { apikey: key, Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: JSON.stringify(args),
     cache: "no-store",
+    signal: AbortSignal.timeout(8000),
   });
   if (!res.ok) throw new Error(`rpc-${res.status}`);
   const text = await res.text();

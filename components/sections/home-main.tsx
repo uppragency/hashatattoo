@@ -148,6 +148,10 @@ export default function HomeMain() {
             <div className="discipline-more">
               <Link href="/tatuaje-realism-bucuresti">TATUAJE REALISM</Link>
               <Link href="/tatuaje-black-and-grey-bucuresti">BLACK AND GREY</Link>
+              <Link href="/cover-up-tatuaje-bucuresti">COVER-UP TATUAJE</Link>
+              <Link href="/corectare-tatuaje-bucuresti">CORECTARE TATUAJE</Link>
+              <Link href="/stiluri/portrete">TATUAJE PORTRET</Link>
+              <Link href="/stiluri/maneci">MÂNECI</Link>
             </div>
             </div>
           </article>
@@ -174,7 +178,13 @@ export default function HomeMain() {
               </Link>
             <div className="discipline-more">
               <Link href="/piercing-ureche-bucuresti">PIERCING URECHE</Link>
+              <Link href="/piercing-cartilaj-bucuresti">HELIX ȘI TRAGUS</Link>
+              <Link href="/piercing-industrial-bucuresti">PIERCING INDUSTRIAL</Link>
+              <Link href="/piercing-nas-bucuresti">PIERCING NAS ȘI SEPTUM</Link>
               <Link href="/piercing-buric-bucuresti">PIERCING BURIC</Link>
+              <Link href="/piercing-limba-bucuresti">PIERCING LIMBĂ</Link>
+              <Link href="/piercing-spranceana-bucuresti">PIERCING SPRÂNCEANĂ</Link>
+              <Link href="/piercing-dermal-bucuresti">PIERCING DERMAL</Link>
             </div>
             </div>
           </article>
@@ -343,9 +353,9 @@ export default function HomeMain() {
           <div>
             <span className="giant-star" aria-hidden="true">✳︎</span>
             <h2>
-              Salon de tatuaje
+              Salon de piercing
               <br />
-              {"în "}
+              {"și tatuaje în "}
               <em>București,</em>
               <br />
               Sector 4.
@@ -353,7 +363,13 @@ export default function HomeMain() {
           </div>
           <div>
             <p>
-              Hasha Tattoo este un studio de tatuaje și piercing situat pe Bulevardul Mărășești, într-o zonă ușor de ajuns din centrul Bucureștiului. Lucrăm pentru clienți care vor un tatuaj corporal sau cosmetic realizat în condiții igienice stricte, cu artiști care iau în serios fiecare detaliu.
+              Hasha Tattoo este un salon de piercing și tatuaje din București, pe Bulevardul Mărășești nr. 80, în Sectorul 4. Lucrăm într-un studio privat, doar cu programare, cu ace sterile de unică folosință și tușuri vegane.
+            </p>
+            <p>
+              <Link className="inline-link" href="/piercing">Piercingurile</Link> au prețuri fixe: 80 lei în lobul urechii, 150 lei în cartilaj, industrial, nas, septum, buric, buză sau sprânceană și 250 lei pentru dermal, cu bijuteria inclusă. <Link className="inline-link" href="/tatuaje">Tatuajele</Link> se calculează după timpul de lucru, iar estimarea o primești după ce vedem ideea, dimensiunea și zona. Toate detaliile sunt pe pagina de <Link className="inline-link" href="/preturi-tatuaje">prețuri tatuaje și piercing</Link>.
+            </p>
+            <p>
+              Vii din alt sector? Vezi ruta din <Link className="inline-link" href="/zone/sector-3">Sector 3</Link>, <Link className="inline-link" href="/zone/sector-5">Sector 5</Link>, <Link className="inline-link" href="/zone/sector-6">Sector 6</Link> sau din <Link className="inline-link" href="/zone">celelalte zone din București</Link>.
             </p>
             <a className="text-arrow" href="https://wa.me/40766422219?text=Bun%C4%83%21%20A%C8%99%20dori%20mai%20multe%20detalii%20despre%20serviciile%20Hasha%20Tattoo." target="_blank" rel="noopener noreferrer" data-cta="whatsapp">
               {"SCRIE-NE ACUM "}
@@ -379,6 +395,27 @@ export default function HomeMain() {
             </p>
           </div>
           <div className="faq-list reveal">
+            <details>
+              <summary>
+                Cât costă un piercing la voi?
+                <span>+</span>
+              </summary>
+              <p>Lobul urechii costă 80 lei. Cartilajul, industrialul, nasul, septumul, buricul, buza și sprânceana costă 150 lei fiecare, iar dermalul 250 lei, cu bijuteria inclusă.</p>
+            </details>
+            <details>
+              <summary>
+                Unde este salonul de piercing și tatuaje?
+                <span>+</span>
+              </summary>
+              <p>Pe Bulevardul Mărășești nr. 80, în Sectorul 4 din București. Lucrăm luni până vineri, între 12:00 și 20:00, doar cu programare pe WhatsApp sau la telefon.</p>
+            </details>
+            <details>
+              <summary>
+                Folosiți ac sau pistol pentru piercing?
+                <span>+</span>
+              </summary>
+              <p>Lucrăm cu ac steril, de unică folosință, inclusiv pentru lobul urechii. Pistolul nu este potrivit pentru cartilaj.</p>
+            </details>
             <details>
               <summary>
                 Cum se face un tatuaj?

@@ -5,7 +5,8 @@ import { services } from "@/lib/services";
 import Footer from "@/components/sections/footer";
 import JsonLd from "@/components/JsonLd";
 import QuoteForm from "@/components/QuoteForm";
-import { SITE_URL, SOCIAL_LINKS, contactFor } from "@/lib/site";
+import { WEBSITE_ID, studioNode } from "@/lib/schema";
+import { SITE_URL, contactFor } from "@/lib/site";
 
 const num = (n: number) => String(n).padStart(3, "0");
 const strip = (s: string) => s.replace(/^\d+ \/ /, "");
@@ -37,7 +38,7 @@ export default function LandingPage({ page: p }: { page: Landing }) {
               name: p.title,
               description: p.description,
               inLanguage: "ro-RO",
-              isPartOf: { "@type": "WebSite", name: "Hasha Tattoo", url: `${SITE_URL}/` },
+              isPartOf: { "@id": WEBSITE_ID },
             },
             {
               "@type": "Service",
@@ -45,28 +46,7 @@ export default function LandingPage({ page: p }: { page: Landing }) {
               description: p.description,
               url,
               areaServed: { "@type": "City", name: "București" },
-              provider: {
-                "@type": "TattooParlor",
-                sameAs: SOCIAL_LINKS,
-                name: "Hasha Tattoo",
-                url: `${SITE_URL}/`,
-                telephone: c.e164,
-                address: {
-                  "@type": "PostalAddress",
-                  streetAddress: "Bulevardul Mărășești nr. 80",
-                  addressLocality: "București",
-                  addressRegion: "Sector 4",
-                  addressCountry: "RO",
-                },
-                openingHoursSpecification: [
-                  {
-                    "@type": "OpeningHoursSpecification",
-                    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                    opens: "12:00",
-                    closes: "20:00",
-                  },
-                ],
-              },
+              provider: studioNode(c.e164),
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
                 name: `${name} la Hasha Tattoo`,

@@ -6,7 +6,8 @@ import JsonLd from "@/components/JsonLd";
 import { FaqList, FinalCta, PageHero, waLink } from "@/components/PageParts";
 import { guideBySlug, publishedGuides, type Guide } from "@/lib/guides";
 import { countWords, type Block, type GuideContent } from "@/lib/guide-types";
-import { SITE_URL } from "@/lib/site";
+import { STUDIO_ID } from "@/lib/schema";
+import { PIERCING_NUMBER, SITE_URL, isPiercingPath } from "@/lib/site";
 
 /** Suportă [text](/cale) și **bold** în texte. */
 function inline(text: string): ReactNode[] {
@@ -83,11 +84,11 @@ export default function GuideArticle({ guide, content }: { guide: Guide; content
               wordCount: words,
               inLanguage: "ro-RO",
               datePublished: guide.date,
-              dateModified: guide.date,
+              dateModified: guide.updated ?? guide.date,
               mainEntityOfPage: url,
               image: `${SITE_URL}/assets/${guide.image}`,
-              author: { "@type": "Organization", name: "Hasha Tattoo", url: SITE_URL },
-              publisher: { "@type": "Organization", name: "Hasha Tattoo", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/logo.png` } },
+              author: { "@type": "Organization", "@id": STUDIO_ID, name: "Hasha Tattoo", url: `${SITE_URL}/` },
+              publisher: { "@type": "Organization", "@id": STUDIO_ID, name: "Hasha Tattoo", url: `${SITE_URL}/`, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/logo.png` } },
             },
             {
               "@type": "FAQPage",
@@ -180,7 +181,7 @@ export default function GuideArticle({ guide, content }: { guide: Guide; content
           title={content.cta.title}
           text={content.cta.text}
           image="lucrare-8.webp"
-          wa={waLink(content.cta.wa)}
+          wa={waLink(content.cta.wa, isPiercingPath(`/ghiduri/${guide.slug}`) ? PIERCING_NUMBER : undefined)}
         />
       </main>
       <Footer />

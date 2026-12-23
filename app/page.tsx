@@ -5,7 +5,7 @@ import HomeMain from "@/components/sections/home-main";
 import Footer from "@/components/sections/footer";
 import Lightbox from "@/components/Lightbox";
 import JsonLd from "@/components/JsonLd";
-import { SITE_URL, SOCIAL_LINKS } from "@/lib/site";
+import { studioNode, websiteNode } from "@/lib/schema";
 
 const title = "Salon piercing și tatuaje București Sector 4 | Hasha Tattoo";
 const description =
@@ -17,6 +17,9 @@ export const metadata: Metadata = {
 };
 
 const faq: [string, string][] = [
+  ["Cât costă un piercing la voi?", "Lobul urechii costă 80 lei. Cartilajul, industrialul, nasul, septumul, buricul, buza și sprânceana costă 150 lei fiecare, iar dermalul 250 lei, cu bijuteria inclusă."],
+  ["Unde este salonul de piercing și tatuaje?", "Pe Bulevardul Mărășești nr. 80, în Sectorul 4 din București. Lucrăm luni până vineri, între 12:00 și 20:00, doar cu programare pe WhatsApp sau la telefon."],
+  ["Folosiți ac sau pistol pentru piercing?", "Lucrăm cu ac steril, de unică folosință, inclusiv pentru lobul urechii. Pistolul nu este potrivit pentru cartilaj."],
   ["Cum se face un tatuaj?", "Un aparat electric introduce cerneala în piele cu ajutorul unor ace sterile. Pielea se vindecă în jurul pigmentului, iar desenul rămâne vizibil."],
   ["Doare tatuajul?", "Senzația diferă de la o persoană la alta și în funcție de zona aleasă. Artistul te ajută să te pregătești pentru ședință."],
   ["Cum îngrijesc un tatuaj nou?", "Urmează indicațiile de îngrijire primite de la artist, adaptate tipului de bandaj și lucrării. Menține zona curată și evită iritarea pielii în perioada vindecării."],
@@ -32,28 +35,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "TattooParlor",
-          sameAs: SOCIAL_LINKS,
-          name: "Hasha Tattoo",
-          description: "Studio de tatuaje și piercing în București, Sector 4.",
-          telephone: "+40766422219",
-          email: "hashatattoo@gmail.com",
-          openingHoursSpecification: [
-            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "12:00", closes: "20:00" },
-          ],
-          url: `${SITE_URL}/`,
-          image: `${SITE_URL}/assets/studio.webp`,
-          hasMap: "https://www.google.com/maps?cid=8814312455281840630",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Bulevardul Mărășești nr. 80",
-            addressLocality: "București",
-            addressRegion: "Sector 4",
-            addressCountry: "RO",
-          },
-        }}
+        data={{ "@context": "https://schema.org", "@graph": [websiteNode(), studioNode()] }}
       />
       <JsonLd
         data={{

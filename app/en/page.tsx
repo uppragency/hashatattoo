@@ -6,9 +6,10 @@ import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/sections/footer";
 import { FaqList, FinalCta, PageHero, waLink } from "@/components/PageParts";
 import { PIERCING_PRICES, lei } from "@/lib/prices";
-import { GOOGLE_BUSINESS_URL, SITE_URL, SOCIAL_LINKS } from "@/lib/site";
+import { WEBSITE_ID, STUDIO_ID, studioNode } from "@/lib/schema";
+import { GOOGLE_BUSINESS_URL, SITE_URL } from "@/lib/site";
 
-const title = "Piercing and tattoo studio in Bucharest | Hasha Tattoo";
+const title = "Tattoo and piercing studio in Bucharest: prices, booking";
 const description =
   "Piercing and tattoo studio in Bucharest, Sector 4. Sterile needles, vegan inks, prices listed in lei. Book on WhatsApp. Open Monday to Friday, 12:00 to 20:00.";
 
@@ -52,26 +53,10 @@ export default function EnglishPage() {
               name: title,
               description,
               inLanguage: "en",
-              isPartOf: { "@type": "WebSite", name: "Hasha Tattoo", url: `${SITE_URL}/` },
+              isPartOf: { "@id": WEBSITE_ID },
+              about: { "@id": STUDIO_ID },
             },
-            {
-              "@type": "TattooParlor",
-              name: "Hasha Tattoo",
-              url: `${SITE_URL}/en`,
-              telephone: "+40766422219",
-              sameAs: SOCIAL_LINKS,
-              hasMap: GOOGLE_BUSINESS_URL,
-              openingHoursSpecification: [
-                { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "12:00", closes: "20:00" },
-              ],
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Bulevardul Mărășești nr. 80",
-                addressLocality: "București",
-                addressRegion: "Sector 4",
-                addressCountry: "RO",
-              },
-            },
+            studioNode(),
             {
               "@type": "FAQPage",
               mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),

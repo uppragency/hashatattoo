@@ -13,9 +13,18 @@ export const PIERCING_NUMBER = "40752259040";
 
 const WA_DEFAULT_TEXT = "Bună! Aș dori o programare la Hasha Tattoo.";
 
-/** Paginile de piercing: /piercing, /piercing-*, /verificator-piercing. */
+/** Ghidurile despre piercing care nu au "piercing-" la inceputul adresei. */
+const PIERCING_GUIDES = [
+  "cum-ingrijesti-un-piercing-nou",
+  "cum-alegi-bijuteria-de-piercing",
+  "cat-costa-un-piercing-in-bucuresti",
+  "gauri-in-urechi-unde-se-fac",
+];
+
+/** Paginile de piercing: /piercing, /piercing-*, /verificator-piercing si ghidurile despre piercing. */
 export const isPiercingPath = (pathname: string | null | undefined) =>
-  !!pathname && (pathname === "/piercing" || pathname.startsWith("/piercing-") || pathname === "/verificator-piercing");
+  !!pathname && (pathname === "/piercing" || pathname.startsWith("/piercing-") || pathname === "/verificator-piercing" ||
+    pathname.startsWith("/ghiduri/piercing-") || PIERCING_GUIDES.some((g) => pathname === `/ghiduri/${g}`));
 
 export const contactFor = (piercing: boolean) => {
   const n = piercing ? PIERCING_NUMBER : WHATSAPP_NUMBER;

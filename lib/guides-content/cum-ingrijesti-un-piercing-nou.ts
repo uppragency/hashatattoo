@@ -450,7 +450,7 @@ const content: GuideContent = {
     text: "Scrie-ne pe WhatsApp. Dacă ai o nelămurire sau vrei o verificare a piercingului sau a bijuteriei, un piercer îți răspunde.",
     wa: "Bună! Am o întrebare despre îngrijirea unui piercing făcut la Hasha Tattoo.",
   },
-  related: ["piercing-ureche-ghid", "primul-tau-tatuaj", "cum-ingrijesti-un-tatuaj-nou"],
+  related: ["piercing-buric-vindecare-ingrijire-bijuterii", "piercing-nas-sau-septum-diferente-vindecare", "piercing-limba-umflatura-mancare-vindecare", "piercing-dermal-vindecare-respingere-scoatere"],
 };
 
 export default content;

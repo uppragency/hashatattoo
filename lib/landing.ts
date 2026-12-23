@@ -466,7 +466,7 @@ export const landings: Landing[] = [
       { q: "Cum mă programez?", a: "Cel mai simplu este pe WhatsApp, la +40 752 259 040. Ne spui ce zonă te interesează și, dacă ai, trimiți o imagine cu stilul dorit. Poți suna și luni până vineri, între 12:00 și 20:00." },
       { q: "Cât costă un piercing?", a: "Lobul urechii costă 80 lei. Cartilaj, industrial, buric, nas, septum, buză, sprânceană și smiley costă câte 150 lei. Piercingul intim costă 200 lei, iar dermalul 250 lei, cu bijuteria inclusă la ambele. Manopera (schimbare, remontare, verificare, curățare) costă 30 lei. Lista completă este pe pagina Prețuri." },
     ],
-    related: ["piercing-ureche-bucuresti", "piercing-cartilaj-bucuresti", "piercing-industrial-bucuresti", "piercing-nas-bucuresti", "piercing-dermal-bucuresti", "piercing-limba-bucuresti", "piercing-buric-bucuresti", "tatuaje", "preturi"],
+    related: ["piercing-ureche-bucuresti", "piercing-cartilaj-bucuresti", "piercing-industrial-bucuresti", "piercing-nas-bucuresti", "piercing-dermal-bucuresti", "piercing-limba-bucuresti", "piercing-buric-bucuresti", "piercing-spranceana-bucuresti", "tatuaje", "preturi"],
     quote: {
       service: "piercing",
       title: ["Știi ce vrei?", "Sau încă te gândești?"],

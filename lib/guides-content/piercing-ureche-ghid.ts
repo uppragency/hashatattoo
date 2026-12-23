@@ -293,7 +293,7 @@ const content: GuideContent = {
             ],
           },
         },
-        "Pentru programare, scrie-ne pe WhatsApp la +40 766 422 219 sau sună luni până vineri, între 12:00 și 20:00. Lucrăm într-un [studio privat din București](/contact), pe Bulevardul Mărășești nr. 80, Sector 4.",
+        "Pentru programare, scrie-ne pe WhatsApp la +40 752 259 040 sau sună luni până vineri, între 12:00 și 20:00. Lucrăm într-un [studio privat din București](/contact), pe Bulevardul Mărășești nr. 80, Sector 4.",
         { h3: "Ce să faci în ziua piercingului" },
         {
           ul: [
@@ -455,7 +455,7 @@ const content: GuideContent = {
     },
     {
       q: "Cum mă programez pentru un piercing în ureche?",
-      a: "Scrie-ne pe WhatsApp la +40 766 422 219 și spune-ne ce tip de piercing vrei. Poți suna și luni până vineri, între 12:00 și 20:00. Un piercer îți confirmă dacă anatomia urechii permite ideea ta și îți propune un interval de programare.",
+      a: "Scrie-ne pe WhatsApp la +40 752 259 040 și spune-ne ce tip de piercing vrei. Poți suna și luni până vineri, între 12:00 și 20:00. Un piercer îți confirmă dacă anatomia urechii permite ideea ta și îți propune un interval de programare.",
     },
   ],
   cta: {
@@ -463,7 +463,7 @@ const content: GuideContent = {
     text: "Scrie-ne pe WhatsApp ce piercing te interesează. Un piercer îți spune dacă se potrivește anatomiei tale, ce bijuterie să alegi și când te putem programa.",
     wa: "Bună! Vreau să fac un piercing în ureche la Hasha Tattoo. Putem discuta ce se potrivește urechii mele?",
   },
-  related: ["cum-ingrijesti-un-piercing-nou", "primul-tau-tatuaj", "cum-te-pregatesti-pentru-sedinta-de-tatuaj"],
+  related: ["gauri-in-urechi-unde-se-fac", "piercing-industrial-durere-vindecare-ingrijire", "cum-ingrijesti-un-piercing-nou", "cat-costa-un-piercing-in-bucuresti"],
 };
 
 export default content;

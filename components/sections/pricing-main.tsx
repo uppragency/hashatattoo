@@ -14,6 +14,7 @@ const PRICE_LINKS: Record<string, string> = {
   Nas: "/piercing-nas-bucuresti",
   Septum: "/piercing-nas-bucuresti",
   Dermal: "/piercing-dermal-bucuresti",
+  Sprânceană: "/piercing-spranceana-bucuresti",
 };
 
 const FAQ = [
@@ -82,9 +83,9 @@ export default function PricingMain() {
           <div className="subhero-content">
             <span className="section-kicker-lite">{"HASHA TATTOO / COSTURI & PROGRAMĂRI"}</span>
             <h1>
-              PREȚURI,
+              Prețuri tatuaje și piercing,
               <br />
-              <em>FĂRĂ SURPRIZE.</em>
+              <em>fără surprize.</em>
             </h1>
             <p>Piercingurile au prețuri afișate. Tatuajele se calculează după timpul de lucru, iar estimarea o primești după ce discutăm ideea ta.</p>
           </div>
@@ -141,6 +142,10 @@ export default function PricingMain() {
                 {"TOT DESPRE PIERCING "}
                 <span>↗︎</span>
               </Link>
+              <p>
+                Vezi și ghidurile: <Link className="inline-link" href="/ghiduri/cat-costa-un-piercing-in-bucuresti">cât costă un piercing în București</Link> și{" "}
+                <Link className="inline-link" href="/ghiduri/cat-costa-un-tatuaj-in-bucuresti">cât costă un tatuaj în București</Link>.
+              </p>
             </div>
             <div className="reveal">
               <div className="price-list">

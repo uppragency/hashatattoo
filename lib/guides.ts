@@ -11,6 +11,8 @@ export type Guide = {
   published: boolean;
   /** ISO, doar pentru ghidurile publicate */
   date?: string;
+  /** ISO, data ultimei modificari reale de continut */
+  updated?: string;
   /** titlul H1, împărțit pe două rânduri (al doilea în italic) */
   heroTitle: [string, string];
   /** title și description SEO */
@@ -25,6 +27,104 @@ export type Guide = {
 };
 
 export const guides: Guide[] = [
+  {
+    slug: "piercing-dermal-vindecare-respingere-scoatere",
+    title: "Piercing dermal: vindecare, respingere și scoatere",
+    heroTitle: ["Piercing dermal:", "vindecare și scoatere."],
+    excerpt: "Unde se poate face, cât durează până se fixează, cum recunoști respingerea și de ce nu se scoate acasă.",
+    metaTitle: "Piercing dermal: vindecare, respingere și cum se scoate",
+    metaDescription: "Piercing dermal (microdermal): zone potrivite, cum se montează, cât durează vindecarea, semnele de respingere și cum se scoate corect. Ghid Hasha Tattoo.",
+    imageAlt: "Piercinguri dermale pe spate, realizate la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-5.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "piercing-industrial-durere-vindecare-ingrijire",
+    title: "Piercing industrial: durere, vindecare și îngrijire",
+    heroTitle: ["Piercing industrial:", "ce te așteaptă."],
+    excerpt: "Ce anatomie îi trebuie, cum arată vindecarea lună de lună și ce faci când un capăt se irită.",
+    metaTitle: "Piercing industrial: cât doare și cât se vindecă",
+    metaDescription: "Piercing industrial: ce ureche se potrivește, cât doare, vindecarea lună de lună, când se scurtează bara și cum deosebești iritația de infecție.",
+    imageAlt: "Piercing industrial cu bijuterie lungă în ureche, realizat la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-7.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "piercing-buric-vindecare-ingrijire-bijuterii",
+    title: "Piercing în buric: vindecare, îngrijire și bijuterii",
+    heroTitle: ["Piercing în buric:", "vindecare și îngrijire."],
+    excerpt: "Calendarul vindecării, ce porți, ce faci la sală și la mare și când schimbi bijuteria.",
+    metaTitle: "Piercing în buric: vindecare, îngrijire și bijuterii",
+    metaDescription: "Piercing în buric: cât durează vindecarea, ce haine porți, sport, mare, sarcină, ce bijuterie alegi și semnele de migrare. Ghid practic Hasha Tattoo.",
+    imageAlt: "Piercing în buric cu bijuterie simplă, realizat la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-4.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "piercing-nas-sau-septum-diferente-vindecare",
+    title: "Piercing în nas sau septum: ce alegi",
+    heroTitle: ["Piercing în nas", "sau septum?"],
+    excerpt: "Nară și septum comparate direct: aspect, durere, vindecare, bijuterii și cât de ușor se ascund.",
+    metaTitle: "Piercing în nas sau septum: diferențe, durere, vindecare",
+    metaDescription: "Piercing în nară sau septum? Comparație directă: cât doare, cât se vindecă, ce bijuterie porți, cum îl ascunzi și cum îl îngrijești. Ghid Hasha Tattoo.",
+    imageAlt: "Bijuterii aurii pentru piercing, montate la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-10.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "piercing-limba-umflatura-mancare-vindecare",
+    title: "Piercing în limbă: umflătură, mâncare și vindecare",
+    heroTitle: ["Piercing în limbă:", "prima săptămână."],
+    excerpt: "Planul pe zile: ce mănânci, cum cureți, când scurtezi bara și când mergi la medic.",
+    metaTitle: "Piercing în limbă: umflătură, ce mănânci, vindecare",
+    metaDescription: "Piercing în limbă: ce se întâmplă în prima săptămână, ce mănânci, cum cureți, când schimbi bara, riscuri pentru dinți și când mergi la medic.",
+    imageAlt: "Piercing în limbă cu bijuterie metalică, realizat la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-1.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "cat-costa-un-piercing-in-bucuresti",
+    title: "Cât costă un piercing în București",
+    heroTitle: ["Cât costă un piercing", "în București."],
+    excerpt: "Lista completă de prețuri, de la 80 la 250 lei, costurile de după și cum compari două oferte.",
+    metaTitle: "Cât costă un piercing în București: lista de prețuri, în lei",
+    metaDescription: "Cât costă un piercing în București: lob 80 lei, nas, buric și cartilaj 150 lei, dermal 250 lei. Ce include prețul, costuri ulterioare, comparații.",
+    imageAlt: "Piercinguri și bijuterii pentru ureche, realizate la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-6.webp",
+    published: true,
+    date: "2026-12-23",
+  },
+  {
+    slug: "gauri-in-urechi-unde-se-fac",
+    title: "Găuri în urechi: unde se fac și cum alegi",
+    heroTitle: ["Găuri în urechi:", "unde se fac."],
+    excerpt: "Ac sau pistol, copii, îngrijire și ce faci cu o gaură strâmbă sau închisă.",
+    metaTitle: "Unde se fac găuri în urechi: ac sau pistol, copii, preț",
+    metaDescription: "Unde se fac găuri în urechi în București, de ce acul steril este mai sigur decât pistolul, reguli pentru copii, îngrijire, vindecare și preț.",
+    imageAlt: "Piercing în ureche cu bijuterii mici pe helix și lob, realizat la Hasha Tattoo",
+    category: "Piercing",
+    readMin: 6,
+    image: "pierce-9.webp",
+    published: true,
+    date: "2026-12-23",
+  },
   {
     slug: "primul-tau-tatuaj",
     title: "Primul tău tatuaj: ghid complet",
@@ -80,6 +180,7 @@ export const guides: Guide[] = [
     image: "pierce-9.webp",
     published: true,
     date: "2026-10-16",
+    updated: "2026-12-23",
   },
   {
     slug: "cum-ingrijesti-un-piercing-nou",
@@ -194,6 +295,7 @@ export const guides: Guide[] = [
     image: "pierce-10.webp",
     published: true,
     date: "2026-10-16",
+    updated: "2026-12-23",
   },
   {
     slug: "prima-vizita-la-studio-pas-cu-pas",
@@ -292,6 +394,7 @@ export const guides: Guide[] = [
     image: "pierce-8.webp",
     published: true,
     date: "2026-10-16",
+    updated: "2026-12-23",
   },
   {
     slug: "tatuaj-microblading-machiaj-permanent",

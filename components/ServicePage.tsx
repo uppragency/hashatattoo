@@ -4,12 +4,19 @@ import type { Service } from "@/lib/services";
 import { services } from "@/lib/services";
 import Footer from "@/components/sections/footer";
 import JsonLd from "@/components/JsonLd";
-import { SITE_URL, SOCIAL_LINKS, contactFor } from "@/lib/site";
+import { serviceDetails } from "@/lib/service-details";
+import { guideBySlug } from "@/lib/guides";
+import { studioNode } from "@/lib/schema";
+import { SITE_URL, contactFor } from "@/lib/site";
 
 
 export default function ServicePage({ service: s }: { service: Service }) {
   const url = `${SITE_URL}/${s.slug}`;
   const c = contactFor(s.slug.startsWith("piercing"));
+  const d = serviceDetails[s.slug];
+  const faq = [...s.faq, ...(d?.faq ?? [])];
+  const guideLinks = (d?.guides ?? []).map(guideBySlug).filter((g) => g?.published);
+  const parent = s.slug.startsWith("piercing") ? { name: "Piercing", href: "/piercing" } : { name: "Tatuaje", href: "/tatuaje" };
   const WA = c.wa();
   const family = s.slug.startsWith("piercing");
   const others = services.filter((x) => x.slug !== s.slug && x.slug.startsWith("piercing") === family);
@@ -25,30 +32,19 @@ export default function ServicePage({ service: s }: { service: Service }) {
               description: s.description,
               url,
               areaServed: { "@type": "City", name: "București" },
-              provider: {
-                "@type": "TattooParlor",
-                sameAs: SOCIAL_LINKS,
-                name: "Hasha Tattoo",
-                url: `${SITE_URL}/`,
-                telephone: c.e164,
-                address: {
-                  "@type": "PostalAddress",
-                  streetAddress: "Bulevardul Mărășești nr. 80",
-                  addressLocality: "București",
-                  addressRegion: "Sector 4",
-                  addressCountry: "RO",
-                },
-              },
+              provider: studioNode(c.e164),
+              ...(d?.price ? { offers: { "@type": "Offer", price: d.price, priceCurrency: "RON", url } } : {}),
             },
             {
               "@type": "FAQPage",
-              mainEntity: s.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+              mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
             },
             {
               "@type": "BreadcrumbList",
               itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Acasă", item: `${SITE_URL}/` },
-                { "@type": "ListItem", position: 2, name: s.kicker.charAt(0) + s.kicker.slice(1).toLowerCase(), item: url },
+                { "@type": "ListItem", position: 2, name: parent.name, item: `${SITE_URL}${parent.href}` },
+                { "@type": "ListItem", position: 3, name: s.kicker.charAt(0) + s.kicker.slice(1).toLowerCase(), item: url },
               ],
             },
           ],
@@ -127,6 +123,68 @@ export default function ServicePage({ service: s }: { service: Service }) {
           </div>
         </section>
 
+        {d ? (
+          <>
+            <section className="lp-prices section-pad" id="pe-scurt">
+              <div className="section-kicker reveal">
+                <span>PE SCURT</span>
+                <span>{s.kicker}</span>
+              </div>
+              <div className="lp-split">
+                <div className="lp-head reveal">
+                  <h2>
+                    {d.title[0]}
+                    <br />
+                    <em>{d.title[1]}</em>
+                  </h2>
+                  <p>{d.summary}</p>
+                  <Link className="text-arrow" href="/preturi-tatuaje">
+                    {"TOATE PREȚURILE "}
+                    <span>↗︎</span>
+                  </Link>
+                </div>
+                <div className="reveal">
+                  <div className="price-list">
+                    {d.facts.map(([k, v, note]) => (
+                      <div key={k}>
+                        <span>
+                          {k}
+                          {note ? <small>{note}</small> : null}
+                        </span>
+                        <strong className="fact-value">{v}</strong>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section className="lp-guide section-pad" id="detalii">
+              <div className="section-kicker reveal">
+                <span>CE TREBUIE SĂ ȘTII</span>
+                <span>ÎNAINTE ȘI DUPĂ</span>
+              </div>
+              <div className="lp-guide-grid">
+                {d.items.map((x, i) => (
+                  <div className="lp-guide-item reveal" key={x.title}>
+                    <span>{String(i + 1).padStart(2, "0")}</span>
+                    <h3>{x.title}</h3>
+                    <p>{x.text}</p>
+                  </div>
+                ))}
+              </div>
+              {guideLinks.length ? (
+                <div className="service-more-links reveal">
+                  {guideLinks.map((g) => (
+                    <Link className="text-arrow" href={`/ghiduri/${g!.slug}`} key={g!.slug}>
+                      {g!.title.toUpperCase()} <span>↗︎</span>
+                    </Link>
+                  ))}
+                </div>
+              ) : null}
+            </section>
+          </>
+        ) : null}
+
         <section className="faq-section section-pad" id="faq">
           <div className="section-kicker reveal">
             <span>003 / ÎNTREBĂRI FRECVENTE</span>
@@ -142,7 +200,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
               <p>Pentru recomandări adaptate lucrării tale, vorbește direct cu artistul.</p>
             </div>
             <div className="faq-list reveal">
-              {s.faq.map((f) => (
+              {faq.map((f) => (
                 <details key={f.q}>
                   <summary>
                     {f.q}

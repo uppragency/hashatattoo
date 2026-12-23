@@ -404,7 +404,7 @@ const content: GuideContent = {
     },
     {
       q: "Cum mă programez la Hasha Tattoo?",
-      a: "Scrie-ne pe WhatsApp la +40 766 422 219, cu zona dorită. Poți suna și luni până vineri, între 12:00 și 20:00.",
+      a: "Scrie-ne pe WhatsApp la +40 752 259 040, cu zona dorită. Poți suna și luni până vineri, între 12:00 și 20:00.",
     },
   ],
   cta: {
@@ -412,7 +412,7 @@ const content: GuideContent = {
     text: "Scrie-ne zona piercingului, eventualele alergii și ce stil îți place. Îți spunem ce se potrivește anatomiei tale și cum se vindecă mai bine.",
     wa: "Bună! Vreau să fac un piercing la Hasha Tattoo și aș vrea să discutăm despre bijuteria potrivită.",
   },
-  related: ["piercing-ureche-ghid", "cum-ingrijesti-un-piercing-nou", "alergii-si-piele-sensibila"],
+  related: ["piercing-buric-vindecare-ingrijire-bijuterii", "piercing-nas-sau-septum-diferente-vindecare", "cat-costa-un-piercing-in-bucuresti", "alergii-si-piele-sensibila"],
 };
 
 export default content;
